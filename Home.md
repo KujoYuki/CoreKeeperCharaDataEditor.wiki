@@ -1,1 +1,12 @@
-Welcome to the CoreKeeperCharaDataEditor wiki!
+# CKCharaData Wiki
+
+CoreKeeperCharaEditorでは様々な多くの機能があります。
+また、機能同士を組み合わせたり、modを併用することで幾つもの応用的な遊び方が出来ます。
+解説
+
+ここでは幾つかのユースケースに応じた手順をいくつか紹介します。
+### 説明追加中
+- アイテムの所持数変更
+- ペットのタレント編集
+- 家畜の編集
+- 
