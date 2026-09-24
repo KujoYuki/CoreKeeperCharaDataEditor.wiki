@@ -1,1 +1,1 @@
-PugStrom [公式告知](https://store.steampowered.com/news/app/1621690/view/667248424192574278?l=japanese)
+PugStromの公式過去告知は [こちら](https://store.steampowered.com/news/app/1621690)から
